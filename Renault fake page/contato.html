@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Contato - Renault</title>
+
+<style>
+/* SELETOR UNIVERSAL */
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial;}
+
+/* BODY */
+body{
+    background:linear-gradient(135deg,#eeeeee,#bdbdbd);
+}
+
+/* CONTAINER */
+#container{
+    width:80%;
+    margin:30px auto;
+    background:#fff;
+    padding:20px;
+    border-radius:10px;
+    border:2px solid #212121;
+}
+
+/* MENU */
+.menu{
+    text-align:center;
+    background:#212121;
+    padding:10px;
+}
+
+.menu a{
+    color:#fdd835;
+    margin:0 10px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.menu a:hover{
+    color:white;
+}
+
+/* TÍTULOS */
+h1{
+    text-align:center;
+    margin:20px 0;
+    color:#212121;
+    border-bottom:3px solid #fdd835;
+}
+
+h2{
+    margin-top:20px;
+    color:#424242;
+}
+
+/* PARÁGRAFOS */
+p{
+    margin:10px 0;
+    line-height:1.6;
+}
+
+/* FORMULÁRIO (SELETOR ENCADEADO) */
+.contato form input,
+.contato form textarea{
+    width:100%;
+    padding:10px;
+    margin:8px 0;
+    border:1px solid #ccc;
+}
+
+.contato form input[type=submit]{
+    background:#212121;
+    color:#fdd835;
+    border:2px solid #fdd835;
+    cursor:pointer;
+}
+
+.contato form input[type=submit]:hover{
+    background:#fdd835;
+    color:#000;
+}
+
+/* IMAGEM */
+.imagem{
+    text-align:center;
+    margin-top:20px;
+}
+
+.imagem img{
+    width:300px;
+    border-radius:10px;
+    border:3px solid #212121;
+}
+</style>
+</head>
+
+<body>
+
+<div id="container">
+
+<!-- MENU -->
+<div class="menu">
+<a href="index.html">Início</a>
+<a href="sobre.html">Sobre</a>
+<a href="contato.html">Contato</a>
+</div>
+
+<!-- TÍTULO -->
+<h1>Contato - Renault</h1>
+
+<!-- IMAGEM -->
+<div class="imagem">
+<img src="data:image/png;base64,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" alt="Fábrica Renault">
+</div>
+
+<!-- TEXTO -->
+<h2>Fale conosco</h2>
+<p>Entre em contato com a unidade da Renault para mais informações sobre produção, visitas ou oportunidades.</p>
+
+<!-- FORMULÁRIO -->
+<div class="contato">
+<form>
+<input type="text" placeholder="Nome" required>
+<input type="email" placeholder="Email" required>
+<textarea rows="5" placeholder="Mensagem"></textarea>
+<input type="submit" value="Enviar">
+</form>
+</div>
+
+<!-- INFORMAÇÕES -->
+<h2>Informações</h2>
+<p><strong>Endereço:</strong> Região Metropolitana de Curitiba - PR</p>
+<p><strong>Telefone:</strong> (41) 3380-2662</p>
+<p><strong>Email:</strong> contato@renault.com</p>
+
+</div>
+
+</body>
+</html>

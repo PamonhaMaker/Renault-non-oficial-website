@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Sobre - Renault</title>
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<div id="menu">
+<a href="index.html">Início</a> |
+<a href="sobre.html">Sobre</a> |
+<a href="contato.html">Contato</a>
+</div>
+
+<h1>Fábrica Renault em Curitiba</h1>
+
+<p class="info"><em>Curitiba, 2026</em></p>
+
+<p class="destaque">
+Uma das principais unidades industriais da Renault no Brasil.
+</p>
+
+<h2>🏭 Estrutura</h2>
+<p>Complexo industrial moderno com alta capacidade produtiva.</p>
+
+<h2>🚗 Produção</h2>
+<p>Fabricação de veículos com tecnologia avançada.</p>
+
+<h2>⚙️ Inovação</h2>
+<p>Uso de robótica e automação nos processos.</p>
+
+<h2>📍 Localização</h2>
+<p>Situada na região metropolitana de Curitiba.</p>
+
+<!-- CALCULADORA -->
+<h2>🧮 Cálculo de Produção</h2>
+
+<p>Digite a quantidade de carros produzidos por hora:</p>
+<input type="number" id="carrosHora" placeholder="Ex: 50">
+
+<p>Digite o número de horas trabalhadas:</p>
+<input type="number" id="horas" placeholder="Ex: 8">
+
+<br><br>
+
+<button onclick="calcularProducao()">Calcular Produção</button>
+
+<p id="resultado"></p>
+
+<footer>
+<p>© 2026 - Renault Brasil</p>
+</footer>
+
+</div>
+
+<script>
+function calcularProducao(){
+    let carros = document.getElementById("carrosHora").value;
+    let horas = document.getElementById("horas").value;
+
+    let total = carros * horas;
+
+    document.getElementById("resultado").innerHTML =
+    "Produção total: " + total + " carros por dia 🚗";
+}
+</script>
+
+</body>
+</html>

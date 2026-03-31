@@ -1,0 +1,89 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+}
+
+body{
+    background:linear-gradient(135deg,#eeeeee,#bdbdbd);
+}
+
+/* Container */
+.container{
+    width:80%;
+    margin:40px auto;
+    background:#fff;
+    padding:25px;
+    border-radius:10px;
+    border:2px solid #212121;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* MENU */
+#menu{
+    text-align:center;
+    margin-bottom:25px;
+    background:#212121;
+    padding:10px;
+}
+
+#menu a{
+    margin:0 10px;
+    font-weight:bold;
+    font-size:18px;
+    text-decoration:none;
+    color:#fdd835;
+}
+
+#menu a:hover{
+    color:#fff;
+}
+
+/* TÍTULO */
+h1{
+    text-align:center;
+    color:#212121;
+    margin-bottom:20px;
+    font-family:Impact;
+}
+
+/* SUBTÍTULOS */
+h2{
+    margin-top:20px;
+    color:#424242;
+}
+
+/* PARÁGRAFOS */
+p{
+    margin-top:10px;
+    line-height:1.6;
+}
+
+/* VARIAÇÃO */
+.info{
+    text-align:center;
+    font-size:14px;
+    color:#555;
+}
+
+.destaque{
+    background:#fffde7;
+    padding:15px;
+    border-left:5px solid #fdd835;
+    border-radius:8px;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    margin-top:30px;
+    font-size:14px;
+    color:#212121;
+}
+
+/* EFEITO */
+.container:hover{
+    transform:scale(1.01);
+    transition:0.3s;
+}
